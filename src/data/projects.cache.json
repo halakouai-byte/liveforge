@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-01T07:51:16.093Z",
+  "fetchedAt": "2026-12-02T04:51:11.920Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T07:51:16.093Z",
+      "fetchedAt": "2026-12-02T04:51:11.920Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T07:51:16.093Z",
+      "fetchedAt": "2026-12-02T04:51:11.920Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T07:51:16.093Z",
+      "fetchedAt": "2026-12-02T04:51:11.920Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T07:51:16.093Z",
+      "fetchedAt": "2026-12-02T04:51:11.920Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-01T07:51:16.093Z",
+      "fetchedAt": "2026-12-02T04:51:11.920Z",
       "http": 200
     }
   },
@@ -58,7 +58,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-01T07:46:45Z",
+      "pushed_at": "2026-12-02T04:31:00Z",
       "updated_at": "2026-11-20T23:44:56Z",
       "created_at": "2026-11-20T22:30:05Z",
       "license": "MIT",
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-30T20:27:18Z",
+      "pushed_at": "2026-12-01T07:51:19Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-30T20:11:26Z",
+      "pushed_at": "2026-12-02T04:22:09Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,55 +170,53 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-11-30T20:11:26Z",
+    "pushed_at": "2026-12-02T04:22:09Z",
     "last_commit": {
-      "sha": "674008ddb7ea5059a7e1de86953f506a34ac2e87",
-      "shortSha": "674008d",
-      "date": "2026-11-30T20:11:25Z",
-      "message": "chore: update state 2026-11-30",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/674008ddb7ea5059a7e1de86953f506a34ac2e87"
+      "sha": "e774d88e66eece403b288016f92d30f3283f6839",
+      "shortSha": "e774d88",
+      "date": "2026-12-02T04:22:07Z",
+      "message": "chore: update state 2026-12-02",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/e774d88e66eece403b288016f92d30f3283f6839"
     },
     "commit_dates": [
+      "2026-12-02T04:22:07Z",
       "2026-11-30T20:11:25Z",
       "2026-11-29T16:12:39Z",
       "2026-11-28T16:08:25Z",
       "2026-11-27T17:26:36Z",
       "2026-11-26T17:41:26Z",
       "2026-11-25T17:56:24Z",
-      "2026-11-25T07:37:00Z",
-      "2026-11-24T17:39:27Z",
-      "2026-11-24T10:08:35Z"
+      "2026-11-25T07:37:00Z"
     ],
     "state_commit_dates": [
+      "2026-12-02T04:22:07Z",
       "2026-11-30T20:11:25Z",
       "2026-11-29T16:12:39Z",
       "2026-11-28T16:08:25Z",
       "2026-11-27T17:26:36Z",
       "2026-11-26T17:41:26Z",
       "2026-11-25T17:56:24Z",
-      "2026-11-25T07:37:00Z",
-      "2026-11-24T17:39:27Z",
-      "2026-11-24T10:08:35Z"
+      "2026-11-25T07:37:00Z"
     ],
     "state": {
-      "last_index": 334,
-      "last_date": "2026-11-30",
-      "last_hash": "64d06e26feda8a1f3e9ab152a966f4834c7ae117d3cf0379873248fe583b121a",
-      "last_kind": "quiz"
+      "last_index": 336,
+      "last_date": "2026-12-02",
+      "last_hash": "2a3c358f7b5375bcde7831264ce38471c2b2797a9adbea146718c229766ca513",
+      "last_kind": "word"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "fix",
-      "meaning": "to repair something",
-      "phonetic": "/fɪks/",
-      "example": "Can you fix my bicycle? The wheel is broken.",
-      "type": "verb",
-      "quiz_q": "Which of these means \"fix\"?",
+      "word": "flame",
+      "meaning": "the bright part of a fire",
+      "phonetic": "/fleɪm/",
+      "example": "The flame of the candle burned brightly in the dark room.",
+      "type": "noun",
+      "quiz_q": "What does \"flame\" mean?",
       "quiz_options": [
-        "to travel by boat",
-        "to mix something",
-        "to repair something",
-        "to give something officially"
+        "power or strength",
+        "a quantity of something",
+        "the bright part of a fire",
+        "moving air"
       ]
     }
   },
@@ -231,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-01T07:46:45Z"
+    "lastPush": "2026-12-02T04:31:00Z"
   }
 }

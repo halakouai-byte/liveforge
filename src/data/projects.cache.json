@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-05T23:23:10.740Z",
+  "fetchedAt": "2026-12-06T16:30:29.330Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-05T23:23:10.740Z",
+      "fetchedAt": "2026-12-06T16:30:29.330Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-05T23:23:10.740Z",
+      "fetchedAt": "2026-12-06T16:30:29.330Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-05T23:23:10.740Z",
+      "fetchedAt": "2026-12-06T16:30:29.330Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-05T23:23:10.740Z",
+      "fetchedAt": "2026-12-06T16:30:29.330Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-05T23:23:10.740Z",
+      "fetchedAt": "2026-12-06T16:30:29.330Z",
       "http": 200
     }
   },
@@ -58,7 +58,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-05T21:24:07Z",
+      "pushed_at": "2026-12-06T15:41:56Z",
       "updated_at": "2026-11-20T23:44:56Z",
       "created_at": "2026-11-20T22:30:05Z",
       "license": "MIT",
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-05T16:29:32Z",
+      "pushed_at": "2026-12-05T23:23:12Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-05T16:19:27Z",
+      "pushed_at": "2026-12-06T16:20:10Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-05T16:19:27Z",
+    "pushed_at": "2026-12-06T16:20:10Z",
     "last_commit": {
-      "sha": "48f772d66a09eff085e75812851a4470809f9fd0",
-      "shortSha": "48f772d",
-      "date": "2026-12-05T16:19:26Z",
-      "message": "chore: update state 2026-12-05",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/48f772d66a09eff085e75812851a4470809f9fd0"
+      "sha": "dd8e042b856332c93b838244b90da507c6cfdfbe",
+      "shortSha": "dd8e042",
+      "date": "2026-12-06T16:20:09Z",
+      "message": "chore: update state 2026-12-06",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/dd8e042b856332c93b838244b90da507c6cfdfbe"
     },
     "commit_dates": [
+      "2026-12-06T16:20:09Z",
       "2026-12-05T16:19:26Z",
       "2026-12-04T23:52:34Z",
       "2026-12-04T09:09:47Z",
       "2026-12-03T08:58:42Z",
       "2026-12-02T04:22:07Z",
-      "2026-11-30T20:11:25Z",
-      "2026-11-29T16:12:39Z"
+      "2026-11-30T20:11:25Z"
     ],
     "state_commit_dates": [
+      "2026-12-06T16:20:09Z",
       "2026-12-05T16:19:26Z",
       "2026-12-04T23:52:34Z",
       "2026-12-04T09:09:47Z",
       "2026-12-03T08:58:42Z",
       "2026-12-02T04:22:07Z",
-      "2026-11-30T20:11:25Z",
-      "2026-11-29T16:12:39Z"
+      "2026-11-30T20:11:25Z"
     ],
     "state": {
-      "last_index": 339,
-      "last_date": "2026-12-05",
-      "last_hash": "1667aec292bdcf6a5425c8db6e0b97d5bd5418c9057c51fa972afd44dca82a8d",
+      "last_index": 340,
+      "last_date": "2026-12-06",
+      "last_hash": "5b0b69609f88120aba320dcd9cab3dd4269272306ff226502e8bc02c00210642",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "float",
-      "meaning": "to stay on water or air",
-      "phonetic": "/fləʊt/",
-      "example": "The boat floats on the water.",
-      "type": "verb",
-      "quiz_q": "\"float\" means...?",
+      "word": "flood",
+      "meaning": "a large amount of water covering land",
+      "phonetic": "/flʌd/",
+      "example": "After the heavy rain, the flood covered the whole village.",
+      "type": "noun",
+      "quiz_q": "What does \"flood\" mean?",
       "quiz_options": [
-        "to take in liquid, information",
-        "to stay on water or air",
-        "to walk without a clear direction",
-        "to not have something any more"
+        "a warning sound or feeling of fear",
+        "a round shape",
+        "the power to affect someone",
+        "a large amount of water covering land"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-05T21:24:07Z"
+    "lastPush": "2026-12-06T16:20:10Z"
   }
 }

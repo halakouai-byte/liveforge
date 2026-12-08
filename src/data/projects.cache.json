@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-08T05:44:46.516Z",
+  "fetchedAt": "2026-12-08T19:40:35.356Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T05:44:46.516Z",
+      "fetchedAt": "2026-12-08T19:40:35.356Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T05:44:46.516Z",
+      "fetchedAt": "2026-12-08T19:40:35.356Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T05:44:46.516Z",
+      "fetchedAt": "2026-12-08T19:40:35.356Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T05:44:46.516Z",
+      "fetchedAt": "2026-12-08T19:40:35.356Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T05:44:46.516Z",
+      "fetchedAt": "2026-12-08T19:40:35.356Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-07T20:56:36Z",
+      "pushed_at": "2026-12-08T05:44:49Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-07T20:43:40Z",
+      "pushed_at": "2026-12-08T19:28:58Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,15 +170,16 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-07T20:43:40Z",
+    "pushed_at": "2026-12-08T19:28:58Z",
     "last_commit": {
-      "sha": "94d5f3debdc71a0d42f94bfefdb9c380db79bbae",
-      "shortSha": "94d5f3d",
-      "date": "2026-12-07T20:43:39Z",
-      "message": "chore: update state 2026-12-07",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/94d5f3debdc71a0d42f94bfefdb9c380db79bbae"
+      "sha": "8b48fc74a1eda06e16779dde9e2d0bc2f4f4a4ad",
+      "shortSha": "8b48fc7",
+      "date": "2026-12-08T19:28:56Z",
+      "message": "chore: update state 2026-12-08",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/8b48fc74a1eda06e16779dde9e2d0bc2f4f4a4ad"
     },
     "commit_dates": [
+      "2026-12-08T19:28:56Z",
       "2026-12-07T20:43:39Z",
       "2026-12-06T16:20:09Z",
       "2026-12-05T16:19:26Z",
@@ -188,6 +189,7 @@
       "2026-12-02T04:22:07Z"
     ],
     "state_commit_dates": [
+      "2026-12-08T19:28:56Z",
       "2026-12-07T20:43:39Z",
       "2026-12-06T16:20:09Z",
       "2026-12-05T16:19:26Z",
@@ -197,24 +199,24 @@
       "2026-12-02T04:22:07Z"
     ],
     "state": {
-      "last_index": 341,
-      "last_date": "2026-12-07",
-      "last_hash": "6754a1c99f46497088eecb53ecbb85f9d0106e7812ff65ca5f041526f14d35cf",
+      "last_index": 342,
+      "last_date": "2026-12-08",
+      "last_hash": "484c29b39617c10f0962a92ef4b93d31f9f948a78ad6746a09ce4368c7d3bb2c",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "floor",
-      "meaning": "the bottom of a room",
-      "phonetic": "/flɔː/",
-      "example": "Please clean the floor before the guests arrive.",
-      "type": "noun",
-      "quiz_q": "Choose the correct meaning of \"floor\".",
+      "word": "flow",
+      "meaning": "to move like water",
+      "phonetic": "/fləʊ/",
+      "example": "The river flows to the sea.",
+      "type": "verb",
+      "quiz_q": "Which of these means \"flow\"?",
       "quiz_options": [
-        "a large boat",
-        "the bottom of a room",
-        "a long journey by sea",
-        "an important part of something"
+        "to make a happy sound",
+        "to move like water",
+        "to look at something carefully",
+        "to choose someone by voting"
       ]
     }
   },
@@ -227,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-07T20:56:36Z"
+    "lastPush": "2026-12-08T19:28:58Z"
   }
 }

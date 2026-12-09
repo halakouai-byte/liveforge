@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-09T02:51:13.656Z",
+  "fetchedAt": "2026-12-09T22:41:00.840Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T02:51:13.656Z",
+      "fetchedAt": "2026-12-09T22:41:00.840Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T02:51:13.656Z",
+      "fetchedAt": "2026-12-09T22:41:00.840Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T02:51:13.656Z",
+      "fetchedAt": "2026-12-09T22:41:00.840Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T02:51:13.656Z",
+      "fetchedAt": "2026-12-09T22:41:00.840Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T02:51:13.656Z",
+      "fetchedAt": "2026-12-09T22:41:00.840Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-08T19:40:38Z",
+      "pushed_at": "2026-12-09T02:51:17Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-08T19:28:58Z",
+      "pushed_at": "2026-12-09T22:23:11Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,53 +170,53 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-08T19:28:58Z",
+    "pushed_at": "2026-12-09T22:23:11Z",
     "last_commit": {
-      "sha": "8b48fc74a1eda06e16779dde9e2d0bc2f4f4a4ad",
-      "shortSha": "8b48fc7",
-      "date": "2026-12-08T19:28:56Z",
-      "message": "chore: update state 2026-12-08",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/8b48fc74a1eda06e16779dde9e2d0bc2f4f4a4ad"
+      "sha": "6a516de32e3b58caa526b8970650a4f72a645073",
+      "shortSha": "6a516de",
+      "date": "2026-12-09T22:23:09Z",
+      "message": "chore: update state 2026-12-09",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/6a516de32e3b58caa526b8970650a4f72a645073"
     },
     "commit_dates": [
+      "2026-12-09T22:23:09Z",
       "2026-12-08T19:28:56Z",
       "2026-12-07T20:43:39Z",
       "2026-12-06T16:20:09Z",
       "2026-12-05T16:19:26Z",
       "2026-12-04T23:52:34Z",
       "2026-12-04T09:09:47Z",
-      "2026-12-03T08:58:42Z",
-      "2026-12-02T04:22:07Z"
+      "2026-12-03T08:58:42Z"
     ],
     "state_commit_dates": [
+      "2026-12-09T22:23:09Z",
       "2026-12-08T19:28:56Z",
       "2026-12-07T20:43:39Z",
       "2026-12-06T16:20:09Z",
       "2026-12-05T16:19:26Z",
       "2026-12-04T23:52:34Z",
       "2026-12-04T09:09:47Z",
-      "2026-12-03T08:58:42Z",
-      "2026-12-02T04:22:07Z"
+      "2026-12-03T08:58:42Z"
     ],
     "state": {
-      "last_index": 342,
-      "last_date": "2026-12-08",
-      "last_hash": "484c29b39617c10f0962a92ef4b93d31f9f948a78ad6746a09ce4368c7d3bb2c",
+      "last_index": 343,
+      "last_date": "2026-12-09",
+      "last_hash": "769d3628304753a942e7e398c8e5f8c7adf47e7061d5052cc35e9ce50d18429b",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "flow",
-      "meaning": "to move like water",
-      "phonetic": "/fləʊ/",
-      "example": "The river flows to the sea.",
+      "word": "focus",
+      "meaning": "to concentrate on something",
+      "phonetic": "/ˈfəʊkəs/",
+      "example": "After lunch, they focused on the maths problems.",
       "type": "verb",
-      "quiz_q": "Which of these means \"flow\"?",
+      "quiz_q": "\"focus\" means...?",
       "quiz_options": [
-        "to make a happy sound",
-        "to move like water",
-        "to look at something carefully",
-        "to choose someone by voting"
+        "to get something after trying or asking for it",
+        "to enjoy something",
+        "to concentrate on something",
+        "to guide a person or group"
       ]
     }
   },
@@ -229,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-08T19:40:38Z"
+    "lastPush": "2026-12-09T22:23:11Z"
   }
 }

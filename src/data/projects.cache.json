@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-11T00:30:47.839Z",
+  "fetchedAt": "2026-12-12T00:43:15.923Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T00:30:47.839Z",
+      "fetchedAt": "2026-12-12T00:43:15.923Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T00:30:47.839Z",
+      "fetchedAt": "2026-12-12T00:43:15.923Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T00:30:47.839Z",
+      "fetchedAt": "2026-12-12T00:43:15.923Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T00:30:47.839Z",
+      "fetchedAt": "2026-12-12T00:43:15.923Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-11T00:30:47.839Z",
+      "fetchedAt": "2026-12-12T00:43:15.923Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-10T07:03:21Z",
+      "pushed_at": "2026-12-11T00:30:50Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-11T00:02:50Z",
+      "pushed_at": "2026-12-12T00:26:53Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,53 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-11T00:02:50Z",
+    "pushed_at": "2026-12-12T00:26:53Z",
     "last_commit": {
-      "sha": "70902949bdb01371ce53f22e10a0803be801132a",
-      "shortSha": "7090294",
-      "date": "2026-12-11T00:02:48Z",
-      "message": "chore: update state 2026-12-11",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/70902949bdb01371ce53f22e10a0803be801132a"
+      "sha": "bcf348b1fb84aee14bf6636eb5867d7e71314da7",
+      "shortSha": "bcf348b",
+      "date": "2026-12-12T00:26:52Z",
+      "message": "chore: update state 2026-12-12",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/bcf348b1fb84aee14bf6636eb5867d7e71314da7"
     },
     "commit_dates": [
+      "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
       "2026-12-09T22:23:09Z",
       "2026-12-08T19:28:56Z",
       "2026-12-07T20:43:39Z",
       "2026-12-06T16:20:09Z",
-      "2026-12-05T16:19:26Z",
-      "2026-12-04T23:52:34Z",
-      "2026-12-04T09:09:47Z"
+      "2026-12-05T16:19:26Z"
     ],
     "state_commit_dates": [
+      "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
       "2026-12-09T22:23:09Z",
       "2026-12-08T19:28:56Z",
       "2026-12-07T20:43:39Z",
       "2026-12-06T16:20:09Z",
-      "2026-12-05T16:19:26Z",
-      "2026-12-04T23:52:34Z",
-      "2026-12-04T09:09:47Z"
+      "2026-12-05T16:19:26Z"
     ],
     "state": {
-      "last_index": 345,
-      "last_date": "2026-12-11",
-      "last_hash": "a5c26c799a2f22ea43c483f817766032d90557a07b62f8a04e98a5710a4dcfc2",
+      "last_index": 346,
+      "last_date": "2026-12-12",
+      "last_hash": "7b82e4aa05a359b515c75e062f267713e70433ac76f8c6bc7ef7bad4e46bedaa",
       "last_kind": "word"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "food",
-      "meaning": "things people eat",
-      "phonetic": "/fuːd/",
-      "example": "Rice is the main food in many Asian countries.",
+      "word": "fool",
+      "meaning": "a person who is not wise",
+      "phonetic": "/fuːl/",
+      "example": "Only a fool would drive that fast in the rain.",
       "type": "noun",
-      "quiz_q": "Choose the correct meaning of \"food\".",
+      "quiz_q": "Which of these means \"fool\"?",
       "quiz_options": [
-        "the sweet part of a plant",
-        "a polite act of asking for something",
-        "the number 3",
-        "things people eat"
+        "a person who is not wise",
+        "a young female person",
+        "a person you work with",
+        "a very large sea animal"
       ]
     }
   },
@@ -229,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-11T00:02:50Z"
+    "lastPush": "2026-12-12T00:26:53Z"
   }
 }

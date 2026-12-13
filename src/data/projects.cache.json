@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-13T06:59:28.679Z",
+  "fetchedAt": "2026-12-13T22:59:46.992Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T06:59:28.679Z",
+      "fetchedAt": "2026-12-13T22:59:46.992Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T06:59:28.679Z",
+      "fetchedAt": "2026-12-13T22:59:46.992Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T06:59:28.679Z",
+      "fetchedAt": "2026-12-13T22:59:46.992Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T06:59:28.679Z",
+      "fetchedAt": "2026-12-13T22:59:46.992Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-13T06:59:28.679Z",
+      "fetchedAt": "2026-12-13T22:59:46.992Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-12T23:17:38Z",
+      "pushed_at": "2026-12-13T06:59:30Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-12T23:02:52Z",
+      "pushed_at": "2026-12-13T22:48:38Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-12T23:02:52Z",
+    "pushed_at": "2026-12-13T22:48:38Z",
     "last_commit": {
-      "sha": "f55acf0672713784cbd837740247389e2b8b4d2a",
-      "shortSha": "f55acf0",
-      "date": "2026-12-12T23:02:51Z",
-      "message": "chore: update state 2026-12-12",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/f55acf0672713784cbd837740247389e2b8b4d2a"
+      "sha": "8e508d6f0d7a7311c02fa1da065ffd543a5bf6f6",
+      "shortSha": "8e508d6",
+      "date": "2026-12-13T22:48:36Z",
+      "message": "chore: update state 2026-12-13",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/8e508d6f0d7a7311c02fa1da065ffd543a5bf6f6"
     },
     "commit_dates": [
+      "2026-12-13T22:48:36Z",
       "2026-12-12T23:02:51Z",
       "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
       "2026-12-09T22:23:09Z",
       "2026-12-08T19:28:56Z",
-      "2026-12-07T20:43:39Z",
-      "2026-12-06T16:20:09Z"
+      "2026-12-07T20:43:39Z"
     ],
     "state_commit_dates": [
+      "2026-12-13T22:48:36Z",
       "2026-12-12T23:02:51Z",
       "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
       "2026-12-09T22:23:09Z",
       "2026-12-08T19:28:56Z",
-      "2026-12-07T20:43:39Z",
-      "2026-12-06T16:20:09Z"
+      "2026-12-07T20:43:39Z"
     ],
     "state": {
-      "last_index": 346,
-      "last_date": "2026-12-12",
-      "last_hash": "735d13b8c4d6056698c03b3878192897719575842ac12bbbf87e7bc707248064",
+      "last_index": 347,
+      "last_date": "2026-12-13",
+      "last_hash": "b995c96c554dc97b97e249d78f431ce044db2713427c2fd74c35dd26430f7fb4",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "fool",
-      "meaning": "a person who is not wise",
-      "phonetic": "/fuːl/",
-      "example": "Only a fool would drive that fast in the rain.",
+      "word": "force",
+      "meaning": "power or strength",
+      "phonetic": "/fɔːs/",
+      "example": "The force of the wind broke the window.",
       "type": "noun",
-      "quiz_q": "Which of these means \"fool\"?",
+      "quiz_q": "\"force\" means...?",
       "quiz_options": [
-        "a person who is not wise",
-        "a young female person",
-        "a person you work with",
-        "a very large sea animal"
+        "a clear liquid",
+        "power or strength",
+        "words used to communicate",
+        "special importance given to something"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-12T23:17:38Z"
+    "lastPush": "2026-12-13T22:48:38Z"
   }
 }

@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-14T07:08:00.787Z",
+  "fetchedAt": "2026-12-15T03:56:46.015Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T07:08:00.787Z",
+      "fetchedAt": "2026-12-15T03:56:46.015Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T07:08:00.787Z",
+      "fetchedAt": "2026-12-15T03:56:46.015Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T07:08:00.787Z",
+      "fetchedAt": "2026-12-15T03:56:46.015Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T07:08:00.787Z",
+      "fetchedAt": "2026-12-15T03:56:46.015Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-14T07:08:00.787Z",
+      "fetchedAt": "2026-12-15T03:56:46.015Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-13T22:59:48Z",
+      "pushed_at": "2026-12-14T07:08:03Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-13T22:48:38Z",
+      "pushed_at": "2026-12-15T03:32:43Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-13T22:48:38Z",
+    "pushed_at": "2026-12-15T03:32:43Z",
     "last_commit": {
-      "sha": "8e508d6f0d7a7311c02fa1da065ffd543a5bf6f6",
-      "shortSha": "8e508d6",
-      "date": "2026-12-13T22:48:36Z",
-      "message": "chore: update state 2026-12-13",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/8e508d6f0d7a7311c02fa1da065ffd543a5bf6f6"
+      "sha": "31920c6fe54426926b943a65f5a728b867c4c804",
+      "shortSha": "31920c6",
+      "date": "2026-12-15T03:32:41Z",
+      "message": "chore: update state 2026-12-15",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/31920c6fe54426926b943a65f5a728b867c4c804"
     },
     "commit_dates": [
+      "2026-12-15T03:32:41Z",
       "2026-12-13T22:48:36Z",
       "2026-12-12T23:02:51Z",
       "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
       "2026-12-09T22:23:09Z",
-      "2026-12-08T19:28:56Z",
-      "2026-12-07T20:43:39Z"
+      "2026-12-08T19:28:56Z"
     ],
     "state_commit_dates": [
+      "2026-12-15T03:32:41Z",
       "2026-12-13T22:48:36Z",
       "2026-12-12T23:02:51Z",
       "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
       "2026-12-09T22:23:09Z",
-      "2026-12-08T19:28:56Z",
-      "2026-12-07T20:43:39Z"
+      "2026-12-08T19:28:56Z"
     ],
     "state": {
-      "last_index": 347,
-      "last_date": "2026-12-13",
-      "last_hash": "b995c96c554dc97b97e249d78f431ce044db2713427c2fd74c35dd26430f7fb4",
-      "last_kind": "quiz"
+      "last_index": 349,
+      "last_date": "2026-12-15",
+      "last_hash": "6bfc540f54866a0c80d138bed4fd99793be03b4033d8d16e46ec8719c09df21c",
+      "last_kind": "word"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "force",
-      "meaning": "power or strength",
-      "phonetic": "/fɔːs/",
-      "example": "The force of the wind broke the window.",
+      "word": "forest",
+      "meaning": "a large area of trees",
+      "phonetic": "/ˈfɒrɪst/",
+      "example": "Many animals live in the forest near our town.",
       "type": "noun",
-      "quiz_q": "\"force\" means...?",
+      "quiz_q": "Choose the correct meaning of \"forest\".",
       "quiz_options": [
-        "a clear liquid",
-        "power or strength",
-        "words used to communicate",
-        "special importance given to something"
+        "a story",
+        "a large area of trees",
+        "one of two parts",
+        "a place where something happens"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-13T22:59:48Z"
+    "lastPush": "2026-12-15T03:32:43Z"
   }
 }

@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-15T13:25:02.431Z",
+  "fetchedAt": "2026-12-16T03:03:24.478Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T13:25:02.431Z",
+      "fetchedAt": "2026-12-16T03:03:24.478Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T13:25:02.431Z",
+      "fetchedAt": "2026-12-16T03:03:24.478Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T13:25:02.431Z",
+      "fetchedAt": "2026-12-16T03:03:24.478Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T13:25:02.431Z",
+      "fetchedAt": "2026-12-16T03:03:24.478Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-15T13:25:02.431Z",
+      "fetchedAt": "2026-12-16T03:03:24.478Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T03:56:48Z",
+      "pushed_at": "2026-12-15T13:25:05Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T03:32:43Z",
+      "pushed_at": "2026-12-16T02:55:12Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-15T03:32:43Z",
+    "pushed_at": "2026-12-16T02:55:12Z",
     "last_commit": {
-      "sha": "31920c6fe54426926b943a65f5a728b867c4c804",
-      "shortSha": "31920c6",
-      "date": "2026-12-15T03:32:41Z",
-      "message": "chore: update state 2026-12-15",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/31920c6fe54426926b943a65f5a728b867c4c804"
+      "sha": "667f452600542f263cca62d5b64c24f0c2598886",
+      "shortSha": "667f452",
+      "date": "2026-12-16T02:55:10Z",
+      "message": "chore: update state 2026-12-16",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/667f452600542f263cca62d5b64c24f0c2598886"
     },
     "commit_dates": [
+      "2026-12-16T02:55:10Z",
       "2026-12-15T03:32:41Z",
       "2026-12-13T22:48:36Z",
       "2026-12-12T23:02:51Z",
       "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
-      "2026-12-09T22:23:09Z",
-      "2026-12-08T19:28:56Z"
+      "2026-12-09T22:23:09Z"
     ],
     "state_commit_dates": [
+      "2026-12-16T02:55:10Z",
       "2026-12-15T03:32:41Z",
       "2026-12-13T22:48:36Z",
       "2026-12-12T23:02:51Z",
       "2026-12-12T00:26:52Z",
       "2026-12-11T00:02:48Z",
-      "2026-12-09T22:23:09Z",
-      "2026-12-08T19:28:56Z"
+      "2026-12-09T22:23:09Z"
     ],
     "state": {
-      "last_index": 349,
-      "last_date": "2026-12-15",
-      "last_hash": "6bfc540f54866a0c80d138bed4fd99793be03b4033d8d16e46ec8719c09df21c",
+      "last_index": 350,
+      "last_date": "2026-12-16",
+      "last_hash": "a5b50c2c514b8c94eb13b911f21334a31f93d7308db5c3765bd034d755195593",
       "last_kind": "word"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "forest",
-      "meaning": "a large area of trees",
-      "phonetic": "/ˈfɒrɪst/",
-      "example": "Many animals live in the forest near our town.",
-      "type": "noun",
-      "quiz_q": "Choose the correct meaning of \"forest\".",
+      "word": "forget",
+      "meaning": "to not remember something",
+      "phonetic": "/fəˈɡet/",
+      "example": "Do not forget your umbrella.",
+      "type": "verb",
+      "quiz_q": "Which of these means \"forget\"?",
       "quiz_options": [
-        "a story",
-        "a large area of trees",
-        "one of two parts",
-        "a place where something happens"
+        "to give something needed, often regularly",
+        "to say something untrue",
+        "to not remember something",
+        "to become larger"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-15T03:56:48Z"
+    "lastPush": "2026-12-16T02:55:12Z"
   }
 }

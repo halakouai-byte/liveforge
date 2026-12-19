@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-18T21:15:35.878Z",
+  "fetchedAt": "2026-12-19T13:28:36.425Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T21:15:35.878Z",
+      "fetchedAt": "2026-12-19T13:28:36.425Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T21:15:35.878Z",
+      "fetchedAt": "2026-12-19T13:28:36.425Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T21:15:35.878Z",
+      "fetchedAt": "2026-12-19T13:28:36.425Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T21:15:35.878Z",
+      "fetchedAt": "2026-12-19T13:28:36.425Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-18T21:15:35.878Z",
+      "fetchedAt": "2026-12-19T13:28:36.425Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-17T21:24:47Z",
+      "pushed_at": "2026-12-18T21:15:38Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-18T13:48:05Z",
+      "pushed_at": "2026-12-19T13:12:05Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,53 +170,53 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-18T13:48:05Z",
+    "pushed_at": "2026-12-19T13:12:05Z",
     "last_commit": {
-      "sha": "4a705cba313e50fd084686acf79261c4e7d6aa33",
-      "shortSha": "4a705cb",
-      "date": "2026-12-18T13:48:04Z",
-      "message": "chore: update state 2026-12-18",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/4a705cba313e50fd084686acf79261c4e7d6aa33"
+      "sha": "71a76b88c84d0d5b8eed026a69334540caedbf35",
+      "shortSha": "71a76b8",
+      "date": "2026-12-19T13:12:03Z",
+      "message": "chore: update state 2026-12-19",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/71a76b88c84d0d5b8eed026a69334540caedbf35"
     },
     "commit_dates": [
+      "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
       "2026-12-16T17:55:23Z",
       "2026-12-16T02:55:10Z",
       "2026-12-15T03:32:41Z",
       "2026-12-13T22:48:36Z",
-      "2026-12-12T23:02:51Z",
-      "2026-12-12T00:26:52Z"
+      "2026-12-12T23:02:51Z"
     ],
     "state_commit_dates": [
+      "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
       "2026-12-16T17:55:23Z",
       "2026-12-16T02:55:10Z",
       "2026-12-15T03:32:41Z",
       "2026-12-13T22:48:36Z",
-      "2026-12-12T23:02:51Z",
-      "2026-12-12T00:26:52Z"
+      "2026-12-12T23:02:51Z"
     ],
     "state": {
-      "last_index": 352,
-      "last_date": "2026-12-18",
-      "last_hash": "6393560f9ffeba04dcc4bd0bba4b88f03fb7aba8fa1051168e47fec77483cbe2",
+      "last_index": 353,
+      "last_date": "2026-12-19",
+      "last_hash": "58e141279902ddb89419957c2a6a127d139044eaf602152eed61dda510687be5",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "form",
-      "meaning": "a shape",
-      "phonetic": "/fɔːm/",
-      "example": "The cake was in the form of a heart.",
-      "type": "noun",
-      "quiz_q": "What does \"form\" mean?",
+      "word": "formal",
+      "meaning": "official and serious",
+      "phonetic": "/ˈfɔːml/",
+      "example": "Please wear formal clothes for the wedding.",
+      "type": "adjective",
+      "quiz_q": "Choose the correct meaning of \"formal\".",
       "quiz_options": [
-        "something you hear",
-        "the chance of harm",
-        "the process of growing",
-        "a shape"
+        "a smaller amount",
+        "a light red colour",
+        "official and serious",
+        "not thin"
       ]
     }
   },
@@ -229,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-18T13:48:05Z"
+    "lastPush": "2026-12-19T13:12:05Z"
   }
 }

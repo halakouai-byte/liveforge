@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-19T20:25:02.189Z",
+  "fetchedAt": "2026-12-20T13:38:20.605Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-19T20:25:02.189Z",
+      "fetchedAt": "2026-12-20T13:38:20.605Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-19T20:25:02.189Z",
+      "fetchedAt": "2026-12-20T13:38:20.605Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-19T20:25:02.189Z",
+      "fetchedAt": "2026-12-20T13:38:20.605Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-19T20:25:02.189Z",
+      "fetchedAt": "2026-12-20T13:38:20.605Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-19T20:25:02.189Z",
+      "fetchedAt": "2026-12-20T13:38:20.605Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-19T13:28:38Z",
+      "pushed_at": "2026-12-19T20:25:04Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-19T13:12:05Z",
+      "pushed_at": "2026-12-20T13:14:49Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,53 +170,53 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-19T13:12:05Z",
+    "pushed_at": "2026-12-20T13:14:49Z",
     "last_commit": {
-      "sha": "71a76b88c84d0d5b8eed026a69334540caedbf35",
-      "shortSha": "71a76b8",
-      "date": "2026-12-19T13:12:03Z",
-      "message": "chore: update state 2026-12-19",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/71a76b88c84d0d5b8eed026a69334540caedbf35"
+      "sha": "69bfe955b3aecd6aa6bc31d858c06f5eebb54b96",
+      "shortSha": "69bfe95",
+      "date": "2026-12-20T13:14:48Z",
+      "message": "chore: update state 2026-12-20",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/69bfe955b3aecd6aa6bc31d858c06f5eebb54b96"
     },
     "commit_dates": [
+      "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
       "2026-12-16T17:55:23Z",
       "2026-12-16T02:55:10Z",
       "2026-12-15T03:32:41Z",
-      "2026-12-13T22:48:36Z",
-      "2026-12-12T23:02:51Z"
+      "2026-12-13T22:48:36Z"
     ],
     "state_commit_dates": [
+      "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
       "2026-12-16T17:55:23Z",
       "2026-12-16T02:55:10Z",
       "2026-12-15T03:32:41Z",
-      "2026-12-13T22:48:36Z",
-      "2026-12-12T23:02:51Z"
+      "2026-12-13T22:48:36Z"
     ],
     "state": {
-      "last_index": 353,
-      "last_date": "2026-12-19",
-      "last_hash": "58e141279902ddb89419957c2a6a127d139044eaf602152eed61dda510687be5",
+      "last_index": 354,
+      "last_date": "2026-12-20",
+      "last_hash": "d8ef673fef5e0442969113b65ca2cfed1f92b998b7c3f06c7d60615553f558a1",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "formal",
-      "meaning": "official and serious",
-      "phonetic": "/ˈfɔːml/",
-      "example": "Please wear formal clothes for the wedding.",
+      "word": "former",
+      "meaning": "from an earlier time",
+      "phonetic": "/ˈfɔːmə/",
+      "example": "The former president lives in this town.",
       "type": "adjective",
-      "quiz_q": "Choose the correct meaning of \"formal\".",
+      "quiz_q": "Which of these means \"former\"?",
       "quiz_options": [
-        "a smaller amount",
-        "a light red colour",
-        "official and serious",
-        "not thin"
+        "most important; best",
+        "happening often, at fixed times",
+        "worried or nervous",
+        "from an earlier time"
       ]
     }
   },
@@ -229,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-19T13:28:38Z"
+    "lastPush": "2026-12-20T13:14:49Z"
   }
 }

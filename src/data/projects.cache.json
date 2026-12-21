@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-20T20:38:02.457Z",
+  "fetchedAt": "2026-12-21T17:02:59.085Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-20T20:38:02.457Z",
+      "fetchedAt": "2026-12-21T17:02:59.085Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-20T20:38:02.457Z",
+      "fetchedAt": "2026-12-21T17:02:59.085Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-20T20:38:02.457Z",
+      "fetchedAt": "2026-12-21T17:02:59.085Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-20T20:38:02.457Z",
+      "fetchedAt": "2026-12-21T17:02:59.085Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-20T20:38:02.457Z",
+      "fetchedAt": "2026-12-21T17:02:59.085Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-20T13:38:22Z",
+      "pushed_at": "2026-12-20T20:38:04Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-20T13:14:49Z",
+      "pushed_at": "2026-12-21T16:50:00Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,53 +170,53 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-20T13:14:49Z",
+    "pushed_at": "2026-12-21T16:50:00Z",
     "last_commit": {
-      "sha": "69bfe955b3aecd6aa6bc31d858c06f5eebb54b96",
-      "shortSha": "69bfe95",
-      "date": "2026-12-20T13:14:48Z",
-      "message": "chore: update state 2026-12-20",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/69bfe955b3aecd6aa6bc31d858c06f5eebb54b96"
+      "sha": "cc9fad48c077882c2ab68e06f0ff4370b0d1496c",
+      "shortSha": "cc9fad4",
+      "date": "2026-12-21T16:49:57Z",
+      "message": "chore: update state 2026-12-21",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/cc9fad48c077882c2ab68e06f0ff4370b0d1496c"
     },
     "commit_dates": [
+      "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
       "2026-12-16T17:55:23Z",
       "2026-12-16T02:55:10Z",
-      "2026-12-15T03:32:41Z",
-      "2026-12-13T22:48:36Z"
+      "2026-12-15T03:32:41Z"
     ],
     "state_commit_dates": [
+      "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
       "2026-12-16T17:55:23Z",
       "2026-12-16T02:55:10Z",
-      "2026-12-15T03:32:41Z",
-      "2026-12-13T22:48:36Z"
+      "2026-12-15T03:32:41Z"
     ],
     "state": {
-      "last_index": 354,
-      "last_date": "2026-12-20",
-      "last_hash": "d8ef673fef5e0442969113b65ca2cfed1f92b998b7c3f06c7d60615553f558a1",
+      "last_index": 355,
+      "last_date": "2026-12-21",
+      "last_hash": "b65416dcdd83ccb6e83cfa15f3f318ac9724e98b3a5f405ba2a318341e51a9a9",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "former",
-      "meaning": "from an earlier time",
-      "phonetic": "/ˈfɔːmə/",
-      "example": "The former president lives in this town.",
-      "type": "adjective",
-      "quiz_q": "Which of these means \"former\"?",
+      "word": "fortune",
+      "meaning": "luck",
+      "phonetic": "/ˈfɔːtʃuːn/",
+      "example": "He spent his whole fortune on travel.",
+      "type": "noun",
+      "quiz_q": "\"fortune\" means...?",
       "quiz_options": [
-        "most important; best",
-        "happening often, at fixed times",
-        "worried or nervous",
-        "from an earlier time"
+        "special importance given to something",
+        "luck",
+        "a building where people live",
+        "a group of connected things"
       ]
     }
   },
@@ -229,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-20T13:38:22Z"
+    "lastPush": "2026-12-21T16:50:00Z"
   }
 }

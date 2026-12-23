@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-22T22:16:04.398Z",
+  "fetchedAt": "2026-12-23T15:03:19.860Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-22T22:16:04.398Z",
+      "fetchedAt": "2026-12-23T15:03:19.860Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-22T22:16:04.398Z",
+      "fetchedAt": "2026-12-23T15:03:19.860Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-22T22:16:04.398Z",
+      "fetchedAt": "2026-12-23T15:03:19.860Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-22T22:16:04.398Z",
+      "fetchedAt": "2026-12-23T15:03:19.860Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-22T22:16:04.398Z",
+      "fetchedAt": "2026-12-23T15:03:19.860Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-22T15:13:18Z",
+      "pushed_at": "2026-12-22T22:16:06Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-22T14:57:07Z",
+      "pushed_at": "2026-12-23T14:51:14Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,53 +170,53 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-22T14:57:07Z",
+    "pushed_at": "2026-12-23T14:51:14Z",
     "last_commit": {
-      "sha": "e3eed0a6557709c552f3fa5394da57f025f71e37",
-      "shortSha": "e3eed0a",
-      "date": "2026-12-22T14:57:06Z",
-      "message": "chore: update state 2026-12-22",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/e3eed0a6557709c552f3fa5394da57f025f71e37"
+      "sha": "eae24a4dcdd43fae5102bb7537a78e94697a0234",
+      "shortSha": "eae24a4",
+      "date": "2026-12-23T14:51:12Z",
+      "message": "chore: update state 2026-12-23",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/eae24a4dcdd43fae5102bb7537a78e94697a0234"
     },
     "commit_dates": [
+      "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
-      "2026-12-16T17:55:23Z",
-      "2026-12-16T02:55:10Z"
+      "2026-12-16T17:55:23Z"
     ],
     "state_commit_dates": [
+      "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
       "2026-12-18T13:48:04Z",
       "2026-12-17T14:18:14Z",
-      "2026-12-16T17:55:23Z",
-      "2026-12-16T02:55:10Z"
+      "2026-12-16T17:55:23Z"
     ],
     "state": {
-      "last_index": 356,
-      "last_date": "2026-12-22",
-      "last_hash": "81a9e1b308584923dc87de3aef3d56a8359522bf7082581936677cd09068a743",
+      "last_index": 357,
+      "last_date": "2026-12-23",
+      "last_hash": "ad74fbd034fdaaf21170de878870832f90573205fd1c59a320286af67f8e7a79",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "forward",
-      "meaning": "towards the front",
-      "phonetic": "/ˈfɔːwəd/",
-      "example": "Please step forward.",
-      "type": "adverb",
-      "quiz_q": "What does \"forward\" mean?",
+      "word": "found",
+      "meaning": "to start something, e.g. a school",
+      "phonetic": "/faʊnd/",
+      "example": "They found a small school in the village in 1985.",
+      "type": "verb",
+      "quiz_q": "Choose the correct meaning of \"found\".",
       "quiz_options": [
-        "towards the front",
-        "not moving",
-        "within something",
-        "maybe"
+        "to stop sleeping",
+        "to take something as your own",
+        "to form a picture in your mind",
+        "to start something, e.g. a school"
       ]
     }
   },
@@ -229,6 +229,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-22T15:13:18Z"
+    "lastPush": "2026-12-23T14:51:14Z"
   }
 }

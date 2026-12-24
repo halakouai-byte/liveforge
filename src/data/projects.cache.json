@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-23T22:01:37.666Z",
+  "fetchedAt": "2026-12-24T14:59:57.822Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T22:01:37.666Z",
+      "fetchedAt": "2026-12-24T14:59:57.822Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T22:01:37.666Z",
+      "fetchedAt": "2026-12-24T14:59:57.822Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T22:01:37.666Z",
+      "fetchedAt": "2026-12-24T14:59:57.822Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T22:01:37.666Z",
+      "fetchedAt": "2026-12-24T14:59:57.822Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-23T22:01:37.666Z",
+      "fetchedAt": "2026-12-24T14:59:57.822Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-23T15:03:22Z",
+      "pushed_at": "2026-12-23T22:01:41Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-23T14:51:14Z",
+      "pushed_at": "2026-12-24T14:48:17Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-23T14:51:14Z",
+    "pushed_at": "2026-12-24T14:48:17Z",
     "last_commit": {
-      "sha": "eae24a4dcdd43fae5102bb7537a78e94697a0234",
-      "shortSha": "eae24a4",
-      "date": "2026-12-23T14:51:12Z",
-      "message": "chore: update state 2026-12-23",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/eae24a4dcdd43fae5102bb7537a78e94697a0234"
+      "sha": "096cb615372a1fce7ab6db45d29c047c27ccc4cc",
+      "shortSha": "096cb61",
+      "date": "2026-12-24T14:48:16Z",
+      "message": "chore: update state 2026-12-24",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/096cb615372a1fce7ab6db45d29c047c27ccc4cc"
     },
     "commit_dates": [
+      "2026-12-24T14:48:16Z",
       "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
-      "2026-12-18T13:48:04Z",
-      "2026-12-17T14:18:14Z"
+      "2026-12-18T13:48:04Z"
     ],
     "state_commit_dates": [
+      "2026-12-24T14:48:16Z",
       "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
       "2026-12-19T13:12:03Z",
-      "2026-12-18T13:48:04Z",
-      "2026-12-17T14:18:14Z"
+      "2026-12-18T13:48:04Z"
     ],
     "state": {
-      "last_index": 357,
-      "last_date": "2026-12-23",
-      "last_hash": "ad74fbd034fdaaf21170de878870832f90573205fd1c59a320286af67f8e7a79",
+      "last_index": 358,
+      "last_date": "2026-12-24",
+      "last_hash": "e16b5bd712ab0a4f572fd07a969bcc2e1a5a19b7db0ee95237d2f0ab6b2ba5c4",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "found",
-      "meaning": "to start something, e.g. a school",
-      "phonetic": "/faʊnd/",
-      "example": "They found a small school in the village in 1985.",
-      "type": "verb",
-      "quiz_q": "Choose the correct meaning of \"found\".",
+      "word": "frame",
+      "meaning": "a border around something",
+      "phonetic": "/freɪm/",
+      "example": "She put the photo in a wooden frame on the wall.",
+      "type": "noun",
+      "quiz_q": "Which of these means \"frame\"?",
       "quiz_options": [
-        "to stop sleeping",
-        "to take something as your own",
-        "to form a picture in your mind",
-        "to start something, e.g. a school"
+        "a strong feeling of being upset",
+        "a small part from which a plant grows",
+        "the state of the body",
+        "a border around something"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-23T15:03:22Z"
+    "lastPush": "2026-12-24T14:48:17Z"
   }
 }

@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-24T22:05:50.120Z",
+  "fetchedAt": "2026-12-25T15:00:03.376Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T22:05:50.120Z",
+      "fetchedAt": "2026-12-25T15:00:03.376Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T22:05:50.120Z",
+      "fetchedAt": "2026-12-25T15:00:03.376Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T22:05:50.120Z",
+      "fetchedAt": "2026-12-25T15:00:03.376Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T22:05:50.120Z",
+      "fetchedAt": "2026-12-25T15:00:03.376Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-24T22:05:50.120Z",
+      "fetchedAt": "2026-12-25T15:00:03.376Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-24T15:00:00Z",
+      "pushed_at": "2026-12-24T22:05:52Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-24T14:48:17Z",
+      "pushed_at": "2026-12-25T14:43:52Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-24T14:48:17Z",
+    "pushed_at": "2026-12-25T14:43:52Z",
     "last_commit": {
-      "sha": "096cb615372a1fce7ab6db45d29c047c27ccc4cc",
-      "shortSha": "096cb61",
-      "date": "2026-12-24T14:48:16Z",
-      "message": "chore: update state 2026-12-24",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/096cb615372a1fce7ab6db45d29c047c27ccc4cc"
+      "sha": "01bc26d350bafd3869870808f50317e0be9cc211",
+      "shortSha": "01bc26d",
+      "date": "2026-12-25T14:43:50Z",
+      "message": "chore: update state 2026-12-25",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/01bc26d350bafd3869870808f50317e0be9cc211"
     },
     "commit_dates": [
+      "2026-12-25T14:43:50Z",
       "2026-12-24T14:48:16Z",
       "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
-      "2026-12-19T13:12:03Z",
-      "2026-12-18T13:48:04Z"
+      "2026-12-19T13:12:03Z"
     ],
     "state_commit_dates": [
+      "2026-12-25T14:43:50Z",
       "2026-12-24T14:48:16Z",
       "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
       "2026-12-20T13:14:48Z",
-      "2026-12-19T13:12:03Z",
-      "2026-12-18T13:48:04Z"
+      "2026-12-19T13:12:03Z"
     ],
     "state": {
-      "last_index": 358,
-      "last_date": "2026-12-24",
-      "last_hash": "e16b5bd712ab0a4f572fd07a969bcc2e1a5a19b7db0ee95237d2f0ab6b2ba5c4",
+      "last_index": 359,
+      "last_date": "2026-12-25",
+      "last_hash": "35c71622278930aee76b84583ef1eaed48779147c74ac354237c9fc73ad7827a",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "frame",
-      "meaning": "a border around something",
-      "phonetic": "/freɪm/",
-      "example": "She put the photo in a wooden frame on the wall.",
-      "type": "noun",
-      "quiz_q": "Which of these means \"frame\"?",
+      "word": "free",
+      "meaning": "costing nothing",
+      "phonetic": "/friː/",
+      "example": "The museum is free, so you can visit it without paying.",
+      "type": "adjective",
+      "quiz_q": "\"free\" means...?",
       "quiz_options": [
-        "a strong feeling of being upset",
-        "a small part from which a plant grows",
-        "the state of the body",
-        "a border around something"
+        "able to happen",
+        "costing nothing",
+        "sad because you are alone",
+        "allowed by law"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-24T15:00:00Z"
+    "lastPush": "2026-12-25T14:43:52Z"
   }
 }

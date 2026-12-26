@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-25T22:01:52.471Z",
+  "fetchedAt": "2026-12-26T14:22:57.851Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-25T22:01:52.471Z",
+      "fetchedAt": "2026-12-26T14:22:57.851Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-25T22:01:52.471Z",
+      "fetchedAt": "2026-12-26T14:22:57.851Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-25T22:01:52.471Z",
+      "fetchedAt": "2026-12-26T14:22:57.851Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-25T22:01:52.471Z",
+      "fetchedAt": "2026-12-26T14:22:57.851Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-25T22:01:52.471Z",
+      "fetchedAt": "2026-12-26T14:22:57.851Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-25T15:00:05Z",
+      "pushed_at": "2026-12-25T22:01:55Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-25T14:43:52Z",
+      "pushed_at": "2026-12-26T14:07:22Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-25T14:43:52Z",
+    "pushed_at": "2026-12-26T14:07:22Z",
     "last_commit": {
-      "sha": "01bc26d350bafd3869870808f50317e0be9cc211",
-      "shortSha": "01bc26d",
-      "date": "2026-12-25T14:43:50Z",
-      "message": "chore: update state 2026-12-25",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/01bc26d350bafd3869870808f50317e0be9cc211"
+      "sha": "47fed3848b9fa727e50ce3691d4166942769beed",
+      "shortSha": "47fed38",
+      "date": "2026-12-26T14:07:21Z",
+      "message": "chore: update state 2026-12-26",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/47fed3848b9fa727e50ce3691d4166942769beed"
     },
     "commit_dates": [
+      "2026-12-26T14:07:21Z",
       "2026-12-25T14:43:50Z",
       "2026-12-24T14:48:16Z",
       "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
-      "2026-12-20T13:14:48Z",
-      "2026-12-19T13:12:03Z"
+      "2026-12-20T13:14:48Z"
     ],
     "state_commit_dates": [
+      "2026-12-26T14:07:21Z",
       "2026-12-25T14:43:50Z",
       "2026-12-24T14:48:16Z",
       "2026-12-23T14:51:12Z",
       "2026-12-22T14:57:06Z",
       "2026-12-21T16:49:57Z",
-      "2026-12-20T13:14:48Z",
-      "2026-12-19T13:12:03Z"
+      "2026-12-20T13:14:48Z"
     ],
     "state": {
-      "last_index": 359,
-      "last_date": "2026-12-25",
-      "last_hash": "35c71622278930aee76b84583ef1eaed48779147c74ac354237c9fc73ad7827a",
+      "last_index": 360,
+      "last_date": "2026-12-26",
+      "last_hash": "7388af8e0d19d48ec2e9d28939c17709249fc94a30d6dd936cc078fc55e5981d",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "free",
-      "meaning": "costing nothing",
-      "phonetic": "/friː/",
-      "example": "The museum is free, so you can visit it without paying.",
-      "type": "adjective",
-      "quiz_q": "\"free\" means...?",
+      "word": "freedom",
+      "meaning": "the right to do what you want",
+      "phonetic": "/ˈfriːdəm/",
+      "example": "People in this country enjoy freedom of speech.",
+      "type": "noun",
+      "quiz_q": "What does \"freedom\" mean?",
       "quiz_options": [
-        "able to happen",
-        "costing nothing",
-        "sad because you are alone",
-        "allowed by law"
+        "the right to do what you want",
+        "the way things are not the same",
+        "a device for talking",
+        "something made to sell"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-25T15:00:05Z"
+    "lastPush": "2026-12-26T14:07:22Z"
   }
 }

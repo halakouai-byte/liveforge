@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-30T22:51:55.564Z",
+  "fetchedAt": "2026-12-31T22:45:27.265Z",
   "dataStale": false,
   "sources": {
     "repos": {
       "status": "ok",
-      "fetchedAt": "2026-12-30T22:51:55.564Z",
+      "fetchedAt": "2026-12-31T22:45:27.265Z",
       "http": 200
     },
     "user": {
       "status": "ok",
-      "fetchedAt": "2026-12-30T22:51:55.564Z",
+      "fetchedAt": "2026-12-31T22:45:27.265Z",
       "http": 200
     },
     "vocab": {
       "status": "ok",
-      "fetchedAt": "2026-12-30T22:51:55.564Z",
+      "fetchedAt": "2026-12-31T22:45:27.265Z",
       "http": 200
     },
     "state": {
       "status": "ok",
-      "fetchedAt": "2026-12-30T22:51:55.564Z",
+      "fetchedAt": "2026-12-31T22:45:27.265Z",
       "http": 200
     },
     "lessons": {
       "status": "ok",
-      "fetchedAt": "2026-12-30T22:51:55.564Z",
+      "fetchedAt": "2026-12-31T22:45:27.265Z",
       "http": 200
     }
   },
@@ -71,7 +71,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-30T15:25:32Z",
+      "pushed_at": "2026-12-30T22:51:57Z",
       "updated_at": "2026-11-20T22:31:08Z",
       "created_at": "2026-11-20T19:53:17Z",
       "license": "MIT",
@@ -113,7 +113,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-30T15:02:52Z",
+      "pushed_at": "2026-12-31T15:14:55Z",
       "updated_at": "2026-11-20T22:28:03Z",
       "created_at": "2026-11-18T20:07:02Z",
       "license": "MIT",
@@ -170,51 +170,51 @@
     }
   ],
   "vocab": {
-    "pushed_at": "2026-12-30T15:02:52Z",
+    "pushed_at": "2026-12-31T15:14:55Z",
     "last_commit": {
-      "sha": "9c321234ecd16f734b49843cfd150eaba245ab2c",
-      "shortSha": "9c32123",
-      "date": "2026-12-30T15:02:51Z",
-      "message": "chore: update state 2026-12-30",
-      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/9c321234ecd16f734b49843cfd150eaba245ab2c"
+      "sha": "1a63e92517d31572e3505635ac48ac827b6c9216",
+      "shortSha": "1a63e92",
+      "date": "2026-12-31T15:14:53Z",
+      "message": "chore: update state 2026-12-31",
+      "url": "https://github.com/halakouai-byte/english-vocab-daily/commit/1a63e92517d31572e3505635ac48ac827b6c9216"
     },
     "commit_dates": [
+      "2026-12-31T15:14:53Z",
       "2026-12-30T15:02:51Z",
       "2026-12-29T15:45:10Z",
       "2026-12-28T17:42:28Z",
       "2026-12-27T14:29:05Z",
       "2026-12-26T14:07:21Z",
-      "2026-12-25T14:43:50Z",
-      "2026-12-24T14:48:16Z"
+      "2026-12-25T14:43:50Z"
     ],
     "state_commit_dates": [
+      "2026-12-31T15:14:53Z",
       "2026-12-30T15:02:51Z",
       "2026-12-29T15:45:10Z",
       "2026-12-28T17:42:28Z",
       "2026-12-27T14:29:05Z",
       "2026-12-26T14:07:21Z",
-      "2026-12-25T14:43:50Z",
-      "2026-12-24T14:48:16Z"
+      "2026-12-25T14:43:50Z"
     ],
     "state": {
-      "last_index": 364,
-      "last_date": "2026-12-30",
-      "last_hash": "ba79424edea2600743c0bc2394e24dbd655a31217e65e88d8c13a157fa3f5cc2",
+      "last_index": 365,
+      "last_date": "2026-12-31",
+      "last_hash": "40599ba968ce0ae3f1c9d94cf3b18e8862cd99c73df6c58caca1bd99bc6cc611",
       "last_kind": "quiz"
     },
     "lessonCount": 1446,
     "lastWord": {
-      "word": "frighten",
-      "meaning": "to make someone afraid",
-      "phonetic": "/ˈfraɪtn/",
-      "example": "The loud noise frightened the baby.",
-      "type": "verb",
-      "quiz_q": "What does \"frighten\" mean?",
+      "word": "front",
+      "meaning": "the part facing forward",
+      "phonetic": "/frʌnt/",
+      "example": "Please sit in the front of the class so you can hear well.",
+      "type": "noun",
+      "quiz_q": "Choose the correct meaning of \"front\".",
       "quiz_options": [
-        "to be alive",
-        "to end movement",
-        "to go by something",
-        "to make someone afraid"
+        "the direction of the sunset",
+        "a strong feeling",
+        "a government official",
+        "the part facing forward"
       ]
     }
   },
@@ -227,6 +227,6 @@
       "Python",
       "TypeScript"
     ],
-    "lastPush": "2026-12-30T15:25:32Z"
+    "lastPush": "2026-12-31T15:14:55Z"
   }
 }
